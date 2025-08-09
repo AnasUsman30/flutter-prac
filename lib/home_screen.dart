@@ -22,7 +22,7 @@ class HomeScreen extends StatelessWidget {
           ),
           ListTile(
             leading:Icon(Icons.mail),
-            title:Text('Inbox'),
+            title:Text('Inbox Messages'),
           )
         ],
         ),
