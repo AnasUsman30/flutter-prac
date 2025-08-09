@@ -16,7 +16,7 @@ class HomeScreen extends StatelessWidget {
         child: Column(
         children:[
           UserAccountsDrawerHeader(
-              accountEmail:Text('Example.@gmailcom'),
+              accountEmail:Text('AnasUsman30@gmail.com'),
               currentAccountPicture: CircleAvatar(child:Text('ANAS')),
               accountName:Text('ANAS USMAN'),
           ),
