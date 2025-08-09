@@ -6,7 +6,7 @@ class HomeScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: Text('My Application'),
+        title: Text('My first Application'),
         backgroundColor: Colors.purple,
         actions: [
           Icon(Icons.search)
